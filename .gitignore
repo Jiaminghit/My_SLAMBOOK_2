@@ -1,0 +1,9 @@
+build/
+cmake-build-debug/
+
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+.vscode/
